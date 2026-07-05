@@ -1,4 +1,4 @@
-# Starbucks App – End-to-End DevOps CI/CD Pipeline
+# Starbucks Clone App – End-to-End DevOps CI/CD Pipeline
 
 ## Project Workflow
 
